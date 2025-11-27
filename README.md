@@ -1,6 +1,6 @@
 # Project 2: Spectrum Crawler, Indexing, and Clustering
 
-This project crawls Concordia’s Spectrum (Open Access) portal, extracts text from PDF documents, builds an inverted index, and performs TF–IDF + KMeans clustering on a subset of documents related to **"sustainability"** and **"waste"**.
+This project crawls Concordia’s Spectrum (Open Access) portal, extracts text from PDF documents, builds an inverted index, and performs KMeans clustering on a subset of documents related to **"sustainability"** and **"waste"**.
 
 ## 1. Environment Setup
 
@@ -18,16 +18,16 @@ pip install -r requirements.txt
 From project root (directory containing scrapy.cfg):
 
 ```bash
-scrapy crawl crawl_concordia_spectrum -a max_pdfs=40
+scrapy crawl crawl_concordia_spectrum -a max_pdfs= $N
 ```
 
 This will:
 - Crawl inside `library.concordia.ca`
 - Respect robots.txt
-- Download up to 40 PDFs temporarily
+- Download up to N PDFs temporarily
 - Extract text for each PDF
 - Build `data/index.json` (inverted index)
-- Build `data/doc_metadata.json` (metadata + full extracted text)
+- Build `data/doc_metadata.json` (metadata)
 - Delete PDF files after processing
 
 ## 3. Running the Query Script
@@ -55,7 +55,7 @@ python cluster_documents.py
 
 This script:
 1. Recomputes My-collection  
-2. Builds TF–IDF vectors from stored text  
+2. Builds TF–IDF vectors from Index
 3. Runs KMeans for k = 2, 10, 20  
 4. Prints:
    - Document counts per cluster  
@@ -65,7 +65,7 @@ This script:
 
 ```bash
 pip install -r requirements.txt
-scrapy crawl crawl_concordia_spectrum -a max_pdfs=40
+scrapy crawl crawl_concordia_spectrum -a max_pdfs= $N
 python query_index.py
 python cluster_documents.py
 ```

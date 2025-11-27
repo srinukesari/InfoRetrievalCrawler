@@ -1,0 +1,440 @@
+***** first run with 200 documents ******
+=== My-collection statistics ===
+Size of Q1 results ('sustainability'): 23
+Size of Q2 results ('waste'): 0
+Size of My-collection (union): 23
+
+================ KMeans with k = 2 ================
+Documents per cluster:
+  Cluster 0: 5 docs
+  Cluster 1: 18 docs
+
+Top 50 terms for Cluster 0:
+preservation, digital, https, oa, org, www, frq, premis, islandora, repository, 20230, open, objects, web, yes, journals, functionality, aip, fixity, object, metadata, file, bepress, dspace, export, samvera, archive, bit, content, transformative, repositories, canadian, recherche, agreements, 2022, requirements, com, format, omeka, canada, publishing, commons, access, glossary, checksum, checksums, research, storage, mets, contentdm
+
+Top 50 terms for Cluster 1:
+library, university, concordia, webster, libraries, 2014, ccf, vanier, 2016, fund, research, load, students, energy, services, information, shall, strat, 2015, librarian, data, users, presentation, collection, access, 2017, student, course, books, year, committee, beaudry, new, collections, room, librarians, computer, study, facilities, csu, academic, time, computing, use, digital, iits, 000, grey, arts, staff
+
+================ KMeans with k = 10 ================
+Documents per cluster:
+  Cluster 0: 2 docs
+  Cluster 1: 4 docs
+  Cluster 2: 3 docs
+  Cluster 3: 2 docs
+  Cluster 4: 3 docs
+  Cluster 5: 4 docs
+  Cluster 6: 2 docs
+  Cluster 7: 1 docs
+  Cluster 8: 1 docs
+  Cluster 9: 1 docs
+
+Top 50 terms for Cluster 0:
+oa, https, org, frq, 20230, web, journals, www, open, transformative, agreements, 2022, publishing, archive, plan, researchers, journal, access, coalition, archiving, policy, 2023, options, crkn, policies, authors, articles, doi, com, 2020, author, 2019, self, 2021, revised, publication, publishers, hybrid, crossref, american, research, society, embargo, publications, compliance, financial, fees, funded, al, agency
+
+Top 50 terms for Cluster 1:
+library, 2016, concordia, 2017, webster, university, research, presentation, librarian, vanier, information, books, students, montréal, librarians, collection, québec, arts, digital, studies, year, kloda, collections, book, press, beaudry, riva, ontario, course, libr, fonds, reference, access, provost, room, services, polanyi, ifla, academic, november, new, study, mcgill, staff, exhibition, guylaine, group, graduate, conference, years
+
+Top 50 terms for Cluster 2:
+preservation, digital, premis, islandora, objects, yes, repository, https, functionality, fixity, object, metadata, file, bepress, dspace, aip, export, samvera, org, bit, repositories, format, omeka, recherche, content, glossary, checksum, checksums, storage, www, commons, mets, contentdm, canadian, eprints, fedora, ndsa, uploaded, canada, requirements, bibliothèques, digitalcommons, ingest, systems, information, technical, safeguarding, alliance, files, libraries
+
+Top 50 terms for Cluster 3:
+energy, load, appliances, consumption, nilm, forecasting, frequency, attention, model, data, appliance, power, figure, patterns, neural, bilstm, mechanism, time, smart, monitoring, models, cnn, gnn, disaggregation, low, vol, ground, layer, lstm, intrusive, truth, proposed, lst, identification, efficiency, electric, graph, accuracy, usage, temporal, household, sequence, hidden, performance, input, ability, real, ht, crucial, term
+
+Top 50 terms for Cluster 4:
+ccf, university, shall, users, computer, computing, iits, facilities, ccsa, usernames, privacy, policy, information, page, mail, remove, use, legislation, appropriate, access, systems, administrative, pages, right, alter, abuse, username, advertising, authoritative, passwords, unsolicited, inspect, resources, action, authorized, user, policies, responsibility, expected, investigation, unless, defined, reserves, time, groups, ensure, student, faculty, materials, staff
+
+Top 50 terms for Cluster 5:
+2014, library, libraries, concordia, 2015, webster, vanier, university, retrieved, collection, beaudry, grey, nuns, collections, research, room, librarians, qc, des, presentation, 15, reading, 000, canada, books, http, et, artexte, new, digital, fonds, montreal, transformation, study, students, rooms, course, neugebauer, librarian, year, services, academic, student, little, consultation, carson, print, documentaires, january, team
+
+Top 50 terms for Cluster 6:
+strat, optical, routing, packet, topology, hybrid, path, clos, switches, load, traffic, expander, data, flow, flows, performance, congestion, eps, topologies, switch, sp, network, latency, forwarding, throughput, center, algorithm, metric, fig, networks, switching, node, ping, ecmp, paths, architecture, centers, high, port, elephant, delay, figure, electrical, based, testbed, hop, scalable, tier, rt, scalability
+
+Top 50 terms for Cluster 7:
+library, fund, 2023, shall, csu, vanier, services, committee, webster, university, students, agreement, 2029, accordance, parties, leisure, headphones, 11pm, 8am, total, student, night, tuition, regulation, refund, bank, 2022, year, librarian, lsfc, libraries, coordinator, chair, 2020, spent, entrances, lsf, years, associate, period, credit, semester, project, representatives, winter, agree, initials, disbursed, exits, 2019
+
+Top 50 terms for Cluster 8:
+library, 2010, fund, committee, webster, csu, services, vanier, 2011, libraries, textbooks, student, course, reserves, laptops, service, night, study, february, good, improvements, room, representative, university, gerald, vp, money, examination, carpet, beasley, zones, approx, summer, loan, lb, period, hour, available, director, new, silent, revenues, campaign, classes, bookstore, placement, report, students, value, meeting
+
+Top 50 terms for Cluster 9:
+2024, library, csu, fund, vanier, webster, 11pm, 8am, headphones, committee, night, entrances, lsf, services, 2025, total, librarian, blouin, entrance, lb2, exits, lsfc, libraries, students, leisure, year, semester, spaces, spent, associate, university, budget, purchased, project, representative, loans, 603, new, student, course, dianne, cmor, coordinator, lecchino, cables, vacant, maria, buckland, chitoroaga, microphones
+
+================ KMeans with k = 20 ================
+Documents per cluster:
+  Cluster 0: 2 docs
+  Cluster 1: 4 docs
+  Cluster 2: 3 docs
+  Cluster 3: 2 docs
+  Cluster 4: 3 docs
+  Cluster 5: 4 docs
+  Cluster 6: 0 docs
+  Cluster 7: 1 docs
+  Cluster 8: 1 docs
+  Cluster 9: 0 docs
+  Cluster 10: 0 docs
+  Cluster 11: 0 docs
+  Cluster 12: 2 docs
+  Cluster 13: 0 docs
+  Cluster 14: 0 docs
+  Cluster 15: 1 docs
+  Cluster 16: 0 docs
+  Cluster 17: 0 docs
+  Cluster 18: 0 docs
+  Cluster 19: 0 docs
+
+Top 50 terms for Cluster 0:
+energy, load, appliances, consumption, nilm, forecasting, frequency, attention, model, data, appliance, power, figure, patterns, neural, bilstm, mechanism, time, smart, monitoring, models, cnn, gnn, disaggregation, low, vol, ground, layer, lstm, intrusive, truth, proposed, lst, identification, efficiency, electric, graph, accuracy, usage, temporal, household, sequence, hidden, performance, input, ability, real, ht, crucial, term
+
+Top 50 terms for Cluster 1:
+library, 2016, concordia, 2017, webster, university, research, presentation, librarian, vanier, information, books, students, montréal, librarians, collection, québec, arts, digital, studies, year, kloda, collections, book, press, beaudry, riva, ontario, course, libr, fonds, reference, access, provost, room, services, polanyi, ifla, academic, november, new, study, mcgill, staff, exhibition, guylaine, group, graduate, conference, years
+
+Top 50 terms for Cluster 2:
+preservation, digital, premis, islandora, objects, yes, repository, https, functionality, fixity, object, metadata, file, bepress, dspace, aip, export, samvera, org, bit, repositories, format, omeka, recherche, content, glossary, checksum, checksums, storage, www, commons, mets, contentdm, canadian, eprints, fedora, ndsa, uploaded, canada, requirements, bibliothèques, digitalcommons, ingest, systems, information, technical, safeguarding, alliance, files, libraries
+
+Top 50 terms for Cluster 3:
+strat, optical, routing, packet, topology, hybrid, path, clos, switches, load, traffic, expander, data, flow, flows, performance, congestion, eps, topologies, switch, sp, network, latency, forwarding, throughput, center, algorithm, metric, fig, networks, switching, node, ping, ecmp, paths, architecture, centers, high, port, elephant, delay, figure, electrical, based, testbed, hop, scalable, tier, rt, scalability
+
+Top 50 terms for Cluster 4:
+ccf, university, shall, users, computer, computing, iits, facilities, ccsa, usernames, privacy, policy, information, page, mail, remove, use, legislation, appropriate, access, systems, administrative, pages, right, alter, abuse, username, advertising, authoritative, passwords, unsolicited, inspect, resources, action, authorized, user, policies, responsibility, expected, investigation, unless, defined, reserves, time, groups, ensure, student, faculty, materials, staff
+
+Top 50 terms for Cluster 5:
+2014, library, libraries, concordia, 2015, webster, vanier, university, retrieved, collection, beaudry, grey, nuns, collections, research, room, librarians, qc, des, presentation, 15, reading, 000, canada, books, http, et, artexte, new, digital, fonds, montreal, transformation, study, students, rooms, course, neugebauer, librarian, year, services, academic, student, little, consultation, carson, print, documentaires, january, team
+
+Top 50 terms for Cluster 6:
+2014, library, libraries, concordia, 2015, webster, vanier, university, retrieved, collection, beaudry, grey, nuns, collections, research, room, librarians, qc, des, presentation, 15, reading, 000, canada, books, http, et, artexte, new, digital, fonds, montreal, transformation, study, students, rooms, course, neugebauer, librarian, year, services, academic, student, little, consultation, carson, print, documentaires, january, team
+
+Top 50 terms for Cluster 7:
+library, fund, 2023, shall, csu, vanier, services, committee, webster, university, students, agreement, 2029, accordance, parties, leisure, headphones, 11pm, 8am, total, student, night, tuition, regulation, refund, bank, 2022, year, librarian, lsfc, libraries, coordinator, chair, 2020, spent, entrances, lsf, years, associate, period, credit, semester, project, representatives, winter, agree, initials, disbursed, exits, 2019
+
+Top 50 terms for Cluster 8:
+library, 2010, fund, committee, webster, csu, services, vanier, 2011, libraries, textbooks, student, course, reserves, laptops, service, night, study, february, good, improvements, room, representative, university, gerald, vp, money, examination, carpet, beasley, zones, approx, summer, loan, lb, period, hour, available, director, new, silent, revenues, campaign, classes, bookstore, placement, report, students, value, meeting
+
+Top 50 terms for Cluster 9:
+2014, library, libraries, concordia, 2015, webster, vanier, university, retrieved, collection, beaudry, grey, nuns, collections, research, room, librarians, qc, des, presentation, 15, reading, 000, canada, books, http, et, artexte, new, digital, fonds, montreal, transformation, study, students, rooms, course, neugebauer, librarian, year, services, academic, student, little, consultation, carson, print, documentaires, january, team
+
+Top 50 terms for Cluster 10:
+strat, optical, routing, packet, topology, hybrid, path, clos, switches, load, traffic, expander, data, flow, flows, performance, congestion, eps, topologies, switch, sp, network, latency, forwarding, throughput, center, algorithm, metric, fig, networks, switching, node, ping, ecmp, paths, architecture, centers, high, port, elephant, delay, figure, electrical, based, testbed, hop, scalable, tier, rt, scalability
+
+Top 50 terms for Cluster 11:
+energy, load, appliances, consumption, nilm, forecasting, frequency, attention, model, data, appliance, power, figure, patterns, neural, bilstm, mechanism, time, smart, monitoring, models, cnn, gnn, disaggregation, low, vol, ground, layer, lstm, intrusive, truth, proposed, lst, identification, efficiency, electric, graph, accuracy, usage, temporal, household, sequence, hidden, performance, input, ability, real, ht, crucial, term
+
+Top 50 terms for Cluster 12:
+oa, https, org, frq, 20230, web, journals, www, open, transformative, agreements, 2022, publishing, archive, plan, researchers, journal, access, coalition, archiving, policy, 2023, options, crkn, policies, authors, articles, doi, com, 2020, author, 2019, self, 2021, revised, publication, publishers, hybrid, crossref, american, research, society, embargo, publications, compliance, financial, fees, funded, al, agency
+
+Top 50 terms for Cluster 13:
+2014, library, libraries, concordia, 2015, webster, vanier, university, retrieved, collection, beaudry, grey, nuns, collections, research, room, librarians, qc, des, presentation, 15, reading, 000, canada, books, http, et, artexte, new, digital, fonds, montreal, transformation, study, students, rooms, course, neugebauer, librarian, year, services, academic, student, little, consultation, carson, print, documentaires, january, team
+
+Top 50 terms for Cluster 14:
+oa, https, org, frq, 20230, web, journals, www, open, transformative, agreements, 2022, publishing, archive, plan, researchers, journal, access, coalition, archiving, policy, 2023, options, crkn, policies, authors, articles, doi, com, 2020, author, 2019, self, 2021, revised, publication, publishers, hybrid, crossref, american, research, society, embargo, publications, compliance, financial, fees, funded, al, agency
+
+Top 50 terms for Cluster 15:
+2024, library, csu, fund, vanier, webster, 11pm, 8am, headphones, committee, night, entrances, lsf, services, 2025, total, librarian, blouin, entrance, lb2, exits, lsfc, libraries, students, leisure, year, semester, spaces, spent, associate, university, budget, purchased, project, representative, loans, 603, new, student, course, dianne, cmor, coordinator, lecchino, cables, vacant, maria, buckland, chitoroaga, microphones
+
+Top 50 terms for Cluster 16:
+2014, library, libraries, concordia, 2015, webster, vanier, university, retrieved, collection, beaudry, grey, nuns, collections, research, room, librarians, qc, des, presentation, 15, reading, 000, canada, books, http, et, artexte, new, digital, fonds, montreal, transformation, study, students, rooms, course, neugebauer, librarian, year, services, academic, student, little, consultation, carson, print, documentaires, january, team
+
+Top 50 terms for Cluster 17:
+library, 2016, concordia, 2017, webster, university, research, presentation, librarian, vanier, information, books, students, montréal, librarians, collection, québec, arts, digital, studies, year, kloda, collections, book, press, beaudry, riva, ontario, course, libr, fonds, reference, access, provost, room, services, polanyi, ifla, academic, november, new, study, mcgill, staff, exhibition, guylaine, group, graduate, conference, years
+
+Top 50 terms for Cluster 18:
+library, 2016, concordia, 2017, webster, university, research, presentation, librarian, vanier, information, books, students, montréal, librarians, collection, québec, arts, digital, studies, year, kloda, collections, book, press, beaudry, riva, ontario, course, libr, fonds, reference, access, provost, room, services, polanyi, ifla, academic, november, new, study, mcgill, staff, exhibition, guylaine, group, graduate, conference, years
+
+Top 50 terms for Cluster 19:
+library, 2016, concordia, 2017, webster, university, research, presentation, librarian, vanier, information, books, students, montréal, librarians, collection, québec, arts, digital, studies, year, kloda, collections, book, press, beaudry, riva, ontario, course, libr, fonds, reference, access, provost, room, services, polanyi, ifla, academic, november, new, study, mcgill, staff, exhibition, guylaine, group, graduate, conference, years
+
+********* 2nd run with 977 documents ************
+
+=== Inverted Index statistics ===
+Total documents in index: 977
+Total terms in index: 58231 
+
+=== My-collection statistics ===
+Size of Q1 results ('sustainability'): 23
+Size of Q2 results ('waste'): 6
+Size of My-collection (union): 29
+Vocabulary size for My-collection: 17185 terms
+
+================ KMeans with k = 2 ================
+Documents per cluster:
+  Cluster 0: 27 docs
+  Cluster 1: 2 docs
+
+Top 50 terms for Cluster 0:
+strat, cad, routing, energy, packet, occupant, library, topology, behavior, hybrid, optical, clos, digital, cluster, buildings, expander, occupants, load, path, congestion, loads, building, traffic, switches, triz, eps, consumption, preservation, metric, node, webster, topologies, oais, latency, architectural, forwarding, throughput, 2016, flows, open, flow, algorithm, low, outdoor, architecture, temperature, ccf, 2017, vanier, 2014
+
+Top 50 terms for Cluster 1:
+kiyooka, art, gallery, conceptual, bank, image, press, toronto, hicule, 1972, vancouver, transcanada, artists, directory, morris, imaginary, letters, roy, nationalism, canadian, avant, countercultural, artist, culture, national, wieland, garde, 1973, book, magazine, cid, identity, canada, underground, 1971, utopian, aesthetic, nation, images, artistic, idea, west, 1967, exhibition, cultural, produced, affective, diart, 1969, language
+
+================ KMeans with k = 10 ================
+Documents per cluster:
+  Cluster 0: 2 docs
+  Cluster 1: 2 docs
+  Cluster 2: 2 docs
+  Cluster 3: 2 docs
+  Cluster 4: 3 docs
+  Cluster 5: 2 docs
+  Cluster 6: 2 docs
+  Cluster 7: 2 docs
+  Cluster 8: 2 docs
+  Cluster 9: 10 docs
+
+Top 50 terms for Cluster 0:
+tool, stakeholders, evaluation, criteria, functionality, tools, priorities, requirements, refworks, stakeholder, criterion, elicitation, evaluating, doi, decision, risk, prioritization, could, scholarship, points, hierarchy, features, alternatives, rating, reference, ecosystem, business, vendor, org, adomavicius, https, want, risks, process, licence, citation, product, supported, price, library, digital, would, processes, satisfy, alternate, vullinghs, ahp, saaty, rosendahl, beshansky
+
+Top 50 terms for Cluster 1:
+kiyooka, art, gallery, conceptual, bank, image, press, toronto, hicule, 1972, vancouver, transcanada, artists, directory, morris, imaginary, letters, roy, nationalism, canadian, avant, countercultural, artist, culture, national, wieland, garde, 1973, book, magazine, cid, identity, canada, underground, 1971, utopian, aesthetic, nation, images, artistic, idea, west, 1967, exhibition, cultural, produced, affective, diart, 1969, language
+
+Top 50 terms for Cluster 2:
+strat, routing, packet, topology, optical, hybrid, clos, expander, path, congestion, switches, eps, traffic, metric, topologies, latency, load, forwarding, throughput, flows, flow, ping, ecmp, scalability, elephant, port, node, tier, testbed, hop, switch, algorithm, switching, tor, mice, queue, nodes, ports, ocs, performance, delay, electrical, packets, shortest, fig, bandwidth, td4, osp, metrics, dealer
+
+Top 50 terms for Cluster 3:
+occupant, energy, behavior, cluster, buildings, occupants, consumption, loads, building, outdoor, temperature, clusters, rule, tree, residential, shw, appliances, low, refri, kitch, indoor, decision, saving, clustering, household, air, attributes, node, mining, inefficient, classification, arm, humidity, fig, case, association, partition, microwave, standby, attribute, algorithm, living, table, rules, lamp, confidence, room, washing, rapidminer, capita
+
+Top 50 terms for Cluster 4:
+fund, csu, library, vanier, 2024, webster, 2023, committee, shall, 11pm, headphones, 8am, night, lsf, entrances, lsfc, 2029, textbooks, exits, leisure, appendix, libraries, laptops, 2019, tuition, refund, loaned, spent, loan, 2022, loans, dianne, cmor, 2020, winter, semester, sandbox, parties, librarian, year, lecchino, cables, microphones, coordinator, accordance, chair, student, 2010, total, disbursed
+
+Top 50 terms for Cluster 5:
+cad, oais, architectural, digital, ibid, preservation, bim, archives, emulation, archive, ball, records, archivists, born, architecture, archival, aided, disk, preserving, formats, arrangement, mitchell, obsolete, gollion, infolio, design, 2013, rosenthal, models, storage, suchodoletz, packages, versions, media, files, architects, migration, aips, cadazz, magenta, dirk, ifc, file, chicago, standard, smith, harvard, functional, curating, http
+
+Top 50 terms for Cluster 6:
+library, 2016, 2017, webster, vanier, libr, kloda, beaudry, polanyi, riva, presentation, books, guylaine, ifla, irish, frbr, guest, mcgill, book, librarians, provost, librarian, ontario, bec, montr, press, satellite, karl, studies, room, fonds, massicotte, glis, sheehy, botter, collections, hall, sent, toronto, status, exhibition, association, concordia, wendy, reference, arts, dmp, gheri, year, neugebauer
+
+Top 50 terms for Cluster 7:
+triz, inventive, ideation, object, principles, nonmoving, harmful, principle, thinner, solving, 1995, problem, conflict, length, examples, weight, ideality, altshuller, russian, porous, patents, parameter, wall, contradictions, moving, durability, segmentation, stacking, temperature, designer, speed, effects, solutions, innovation, technical, waste, solved, identical, mountain, stress, parts, soap, chemical, homogeneity, mazur, nesting, qfd, beforehand, shulyak, lev
+
+Top 50 terms for Cluster 8:
+2014, retrieved, libraries, webster, library, beaudry, nuns, 2015, vanier, grey, biblioth, room, artexte, montreal, des, librarians, collections, ques, reading, consultation, documentaires, neugebauer, carson, print, presentation, monographs, rmad, fonds, rooms, transformation, guylaine, gamache, books, canada, droit, charbonneau, little, launch, concordia, archival, january, jewish, webinar, nard, motherhouse, competencies, sla, plasma, azrieli, lacroix
+
+Top 50 terms for Cluster 9:
+ccf, open, shall, avalon, audio, science, psychology, ccsa, usernames, iits, preservation, metadata, computing, islandora, digital, page, privacy, remove, library, video, policy, facilities, administrative, oral, legislation, username, authoritative, mail, scholarship, scientific, byers, heinlein, databrary, practices, postdoctoral, repository, source, access, accessible, passwords, abuse, http, club, wav, freely, mukurtu, edi, alessandroni, openness, computer
+
+================ KMeans with k = 20 ================
+Documents per cluster:
+  Cluster 0: 2 docs
+  Cluster 1: 2 docs
+  Cluster 2: 2 docs
+  Cluster 3: 2 docs
+  Cluster 4: 1 docs
+  Cluster 5: 2 docs
+  Cluster 6: 2 docs
+  Cluster 7: 2 docs
+  Cluster 8: 2 docs
+  Cluster 9: 5 docs
+  Cluster 10: 2 docs
+  Cluster 11: 2 docs
+  Cluster 12: 1 docs
+  Cluster 13: 1 docs
+  Cluster 14: 1 docs
+  Cluster 15: 0 docs
+  Cluster 16: 0 docs
+  Cluster 17: 0 docs
+  Cluster 18: 0 docs
+  Cluster 19: 0 docs
+
+Top 50 terms for Cluster 0:
+tool, stakeholders, evaluation, criteria, functionality, tools, priorities, requirements, refworks, stakeholder, criterion, elicitation, evaluating, doi, decision, risk, prioritization, could, scholarship, points, hierarchy, features, alternatives, rating, reference, ecosystem, business, vendor, org, adomavicius, https, want, risks, process, licence, citation, product, supported, price, library, digital, would, processes, satisfy, alternate, vullinghs, ahp, saaty, rosendahl, beshansky
+
+Top 50 terms for Cluster 1:
+kiyooka, art, gallery, conceptual, bank, image, press, toronto, hicule, 1972, vancouver, transcanada, artists, directory, morris, imaginary, letters, roy, nationalism, canadian, avant, countercultural, artist, culture, national, wieland, garde, 1973, book, magazine, cid, identity, canada, underground, 1971, utopian, aesthetic, nation, images, artistic, idea, west, 1967, exhibition, cultural, produced, affective, diart, 1969, language
+
+Top 50 terms for Cluster 2:
+strat, routing, packet, topology, optical, hybrid, clos, expander, path, congestion, switches, eps, traffic, metric, topologies, latency, load, forwarding, throughput, flows, flow, ping, ecmp, scalability, elephant, port, node, tier, testbed, hop, switch, algorithm, switching, tor, mice, queue, nodes, ports, ocs, performance, delay, electrical, packets, shortest, fig, bandwidth, td4, osp, metrics, dealer
+
+Top 50 terms for Cluster 3:
+occupant, energy, behavior, cluster, buildings, occupants, consumption, loads, building, outdoor, temperature, clusters, rule, tree, residential, shw, appliances, low, refri, kitch, indoor, decision, saving, clustering, household, air, attributes, node, mining, inefficient, classification, arm, humidity, fig, case, association, partition, microwave, standby, attribute, algorithm, living, table, rules, lamp, confidence, room, washing, rapidminer, capita
+
+Top 50 terms for Cluster 4:
+2024, csu, fund, headphones, 11pm, 8am, vanier, library, entrances, lsf, webster, lb2, night, lsfc, exits, 2025, entrance, blouin, loans, committee, dianne, cmor, leisure, cables, vacant, lecchino, loaned, microphones, chitoroaga, spaces, appendix, semester, tablets, spent, 603, expenses, buckland, sandbox, libraries, total, librarian, rajiv, tablet, printing, year, amy, cleaning, 2019, laptops, loan
+
+Top 50 terms for Cluster 5:
+cad, oais, architectural, digital, ibid, preservation, bim, archives, emulation, archive, ball, records, archivists, born, architecture, archival, aided, disk, preserving, formats, arrangement, mitchell, obsolete, gollion, infolio, design, 2013, rosenthal, models, storage, suchodoletz, packages, versions, media, files, architects, migration, aips, cadazz, magenta, dirk, ifc, file, chicago, standard, smith, harvard, functional, curating, http
+
+Top 50 terms for Cluster 6:
+library, 2016, 2017, webster, vanier, libr, kloda, beaudry, polanyi, riva, presentation, books, guylaine, ifla, irish, frbr, guest, mcgill, book, librarians, provost, librarian, ontario, bec, montr, press, satellite, karl, studies, room, fonds, massicotte, glis, sheehy, botter, collections, hall, sent, toronto, status, exhibition, association, concordia, wendy, reference, arts, dmp, gheri, year, neugebauer
+
+Top 50 terms for Cluster 7:
+triz, inventive, ideation, object, principles, nonmoving, harmful, principle, thinner, solving, 1995, problem, conflict, length, examples, weight, ideality, altshuller, russian, porous, patents, parameter, wall, contradictions, moving, durability, segmentation, stacking, temperature, designer, speed, effects, solutions, innovation, technical, waste, solved, identical, mountain, stress, parts, soap, chemical, homogeneity, mazur, nesting, qfd, beforehand, shulyak, lev
+
+Top 50 terms for Cluster 8:
+2014, retrieved, libraries, webster, library, beaudry, nuns, 2015, vanier, grey, biblioth, room, artexte, montreal, des, librarians, collections, ques, reading, consultation, documentaires, neugebauer, carson, print, presentation, monographs, rmad, fonds, rooms, transformation, guylaine, gamache, books, canada, droit, charbonneau, little, launch, concordia, archival, january, jewish, webinar, nard, motherhouse, competencies, sla, plasma, azrieli, lacroix
+
+Top 50 terms for Cluster 9:
+tool, stakeholders, evaluation, criteria, functionality, tools, priorities, requirements, refworks, stakeholder, criterion, elicitation, evaluating, doi, decision, risk, prioritization, could, scholarship, points, hierarchy, features, alternatives, rating, reference, ecosystem, business, vendor, org, adomavicius, https, want, risks, process, licence, citation, product, supported, price, library, digital, would, processes, satisfy, alternate, vullinghs, ahp, saaty, rosendahl, beshansky
+
+Top 50 terms for Cluster 10:
+open, science, psychology, heinlein, byers, scientific, postdoctoral, practices, scholarship, edi, openness, freely, alessandroni, fellow, drs, trainees, preprints, recommendations, promote, citizen, source, disciplines, across, professor, 2022, accessible, institutional, knowledgeable, nicol, discipline, week, notebooks, publication, openly, concordia, funding, library, stakeholders, working, licenses, mandates, inclusive, biology, krista, promoting, departmental, license, labs, culture, institution
+
+Top 50 terms for Cluster 11:
+avalon, audio, preservation, metadata, islandora, video, oral, digital, databrary, http, wav, mukurtu, archivematica, org, bitstream, spotlight, www, repository, mets, solution, https, descriptive, discoverability, functionality, iasa, jhove, drupal, datavyu, pinedrop, refreshing, item, oais, content, migration, literary, file, collections, objects, object, spoken, formats, edu, authenticity, fedora, structuring, ingesting, checksums, packages, term, sustainable
+
+Top 50 terms for Cluster 12:
+club, osler, frontlist, zulima, ebook, frq, fat, library, mcgill, agreements, forensic, scoping, venezuela, collections, film, presentation, acfas, collection, academic, 2024, journals, institutions, libraries, healing, unesco, sophie, vcr, venezuelan, libertad, montreuil, covid, apcs, lows, highs, dysfunctions, page, librarian, title, recherche, assessing, 2023, heritage, review, media, read, cataloguing, highlights, publish, 2022, law
+
+Top 50 terms for Cluster 13:
+fund, 2023, csu, library, shall, vanier, webster, 2029, committee, refund, tuition, 8am, headphones, 11pm, 2020, lsfc, lsf, entrances, 2019, accordance, disbursed, 2022, leisure, regulation, bank, night, parties, loaned, exits, sandbox, credit, 2024, appendix, coordinator, spent, 2018, initials, aggregate, wellness, agree, winter, disburse, thereon, refresh, generality, stapling, invest, investments, hereby, disbursements
+
+Top 50 terms for Cluster 14:
+fund, csu, library, webster, vanier, committee, 2010, textbooks, laptops, approx, reserves, summer, libraries, 2011, silent, night, loan, february, placement, carpet, beasley, zones, gerald, improvements, room, bookstore, reorganization, appendix, money, revenues, packs, student, equipping, spill, doubted, coursepacks, mugs, timeliness, carrel, sticker, specially, 1500, piloted, lighter, t400, downie, concordian, mouth, believes, concluded
+
+Top 50 terms for Cluster 15:
+ccf, shall, usernames, ccsa, iits, computing, remove, privacy, facilities, legislation, page, authoritative, username, mail, policy, passwords, abuse, administrative, inspect, computer, alter, advertising, unsolicited, unless, reserves, users, pages, authorized, right, netnews, subcontractors, improper, administered, prohibited, accidents, privileges, forbidden, investigation, owned, appropriate, otherwise, expected, consent, administrator, responsibility, outlined, intended, others, failures, mailings
+
+Top 50 terms for Cluster 16:
+ccf, shall, usernames, ccsa, iits, computing, remove, privacy, facilities, legislation, page, authoritative, username, mail, policy, passwords, abuse, administrative, inspect, computer, alter, advertising, unsolicited, unless, reserves, users, pages, authorized, right, netnews, subcontractors, improper, administered, prohibited, accidents, privileges, forbidden, investigation, owned, appropriate, otherwise, expected, consent, administrator, responsibility, outlined, intended, others, failures, mailings
+
+Top 50 terms for Cluster 17:
+ccf, shall, usernames, ccsa, iits, computing, remove, privacy, facilities, legislation, page, authoritative, username, mail, policy, passwords, abuse, administrative, inspect, computer, alter, advertising, unsolicited, unless, reserves, users, pages, authorized, right, netnews, subcontractors, improper, administered, prohibited, accidents, privileges, forbidden, investigation, owned, appropriate, otherwise, expected, consent, administrator, responsibility, outlined, intended, others, failures, mailings
+
+Top 50 terms for Cluster 18:
+ccf, shall, usernames, ccsa, iits, computing, remove, privacy, facilities, legislation, page, authoritative, username, mail, policy, passwords, abuse, administrative, inspect, computer, alter, advertising, unsolicited, unless, reserves, users, pages, authorized, right, netnews, subcontractors, improper, administered, prohibited, accidents, privileges, forbidden, investigation, owned, appropriate, otherwise, expected, consent, administrator, responsibility, outlined, intended, others, failures, mailings
+
+Top 50 terms for Cluster 19:
+ccf, shall, usernames, ccsa, iits, computing, remove, privacy, facilities, legislation, page, authoritative, username, mail, policy, passwords, abuse, administrative, inspect, computer, alter, advertising, unsolicited, unless, reserves, users, pages, authorized, right, netnews, subcontractors, improper, administered, prohibited, accidents, privileges, forbidden, investigation, owned, appropriate, otherwise, expected, consent, administrator, responsibility, outlined, intended, others, failures, mailings
+
+********* 3rd run with 4854 documents ************
+
+=== Inverted Index statistics ===
+Total documents in index: 4854
+Total terms in index: 153710 
+
+=== My-collection statistics ===
+Size of Q1 results ('sustainability'): 126
+Size of Q2 results ('waste'): 78
+Size of My-collection (union): 173
+Vocabulary size for My-collection: 56904 terms
+
+================ KMeans with k = 2 ================
+Documents per cluster:
+  Cluster 0: 6 docs
+  Cluster 1: 167 docs
+
+Top 50 terms for Cluster 0:
+bipin, desai, employee, sql, transaction, database, query, tuples, record, insert, relation, relational, tuple, name, attribute, null, emp, dbms, join, entity, attributes, dept, select, empl, string, relations, char, file, scheme, records, delete, fds, smith, write, varchar2, calculus, employees, decomposition, queries, locking, course, keys, salary, item, transactions, dependencies, chapter, deadlock, book, occurrence
+
+Top 50 terms for Cluster 1:
+tio2, wheelchair, cid, p25, wus, energy, pco, photocatalytic, ascaad, doped, jet, figure, air, pressure, bipv, urban, kiyooka, buildings, land, moisture, injection, wind, sdgs, smebr, injector, wheelchairs, biomass, surface, doi, adsorption, 2022, temperature, building, nitrogen, https, thermal, sdg, wall, removal, sustainable, hydrogen, rain, photocatalyst, leakage, emotional, detonation, design, needle, social, architecture
+
+================ KMeans with k = 10 ================
+Documents per cluster:
+  Cluster 0: 4 docs
+  Cluster 1: 154 docs
+  Cluster 2: 2 docs
+  Cluster 3: 2 docs
+  Cluster 4: 2 docs
+  Cluster 5: 1 docs
+  Cluster 6: 2 docs
+  Cluster 7: 2 docs
+  Cluster 8: 2 docs
+  Cluster 9: 2 docs
+
+Top 50 terms for Cluster 0:
+bipin, desai, sql, insert, null, employee, dept, name, char, emp, select, varchar2, delete, dob, typ, attribute, mysql, join, row, st1, copyforward, sin, smith, dname, string, sid, st3, ora, rows, entity, query, st2, sname, foreign, employees, tuples, bdate, ndg, abc, proj, mariadb, tuple, varchar, constraint, dbms, database, sec, trigger, cno, person
+
+Top 50 terms for Cluster 1:
+cid, energy, jet, bipv, pressure, land, urban, buildings, sdgs, injection, injector, wind, biomass, air, figure, sdg, temperature, building, pco, sustainable, hydrogen, detonation, needle, thermal, tio2, doi, https, heat, imd, nozzle, stagnation, architecture, microclimate, solar, liquid, 1016, occupant, cooling, chapter, org, louver, injectors, simulation, mpa, lulc, flow, design, chp, velocity, kpa
+
+Top 50 terms for Cluster 2:
+transaction, employee, database, query, record, tuples, relational, relation, tuple, dbms, attribute, join, attributes, name, entity, empl, emp, relations, scheme, sql, records, locking, file, calculus, write, item, transactions, chapter, deadlock, fds, occurrence, figure, lock, concurrency, queries, book, decomposition, tree, timestamp, recovery, dependencies, string, course, client, copy, dependency, hierarchical, log, manipulation, salary
+
+Top 50 terms for Cluster 3:
+tio2, p25, photocatalytic, doped, photocatalysts, photocatalyst, mek, pco, adsorption, surface, doping, toluene, fluorination, removal, isobutanol, vuv, irradiation, visible, spectra, oxidation, anatase, vocs, pristine, light, band, recombination, catalysis, ppb, hydroxyl, humidity, reaction, degradation, metal, dopant, fluorinated, compounds, fig, concentration, rate, lattice, ions, efficiency, brookite, charge, bet, bench, formaldehyde, uvc, nickel, molecules
+
+Top 50 terms for Cluster 4:
+wheelchair, wus, wheelchairs, disability, emotional, apw, ehmi, rehabilitation, amw, perceptions, mas, physiotherapists, mobility, wdcs, clients, social, assistive, 2024, socio, pedestrians, sedps, experiences, stigma, users, disabilities, theme, participants, aesthetic, inclusivity, physiotherapy, stereotypes, perception, themes, rasoulivalajoozi, doi, https, medical, symbolic, gestures, illumina, empathy, independence, comfort, exactkeyword, trustworthiness, experience, interactions, hekkert, aesthetics, healthcare
+
+Top 50 terms for Cluster 5:
+ascaad, metaverse, session, 2022, virtual, topic, parallel, day, twin, digital, islamic, intelligence, architectural, artificial, immersive, blockchain, beirut, architecture, design, bim, realities, reality, bamboo, prototyping, parametric, game, customisation, figure, 2021, grasshopper, fabrication, augmented, facades, inpatient, visual, arab, environments, image, lebanon, urban, city, patterning, dataset, comfort, landmarks, generative, gamification, syntax, eeg, origami
+
+Top 50 terms for Cluster 6:
+moisture, rain, leakage, mold, wall, vapour, osb, hygrothermal, joist, stochastic, polyisocyanurate, air, permeance, clt, baseline, delphin, wufi, wrb, wool, mineral, exterior, cavity, insulated, deposition, pccs, condensation, walls, insulation, orientation, sheathing, cellulose, load, waterloo, south, influence, pcc, diffusivity, convection, wood, framed, figure, uncertainty, simulation, cladding, north, properties, qcl, infiltration, wind, factor
+
+Top 50 terms for Cluster 7:
+kiyooka, gallery, hicule, art, transcanada, vancouver, artists, countercultural, wieland, image, toronto, nationalism, roy, utopian, directory, letters, garde, bank, conceptual, morris, diart, 1972, avant, poetry, imaginary, book, ondaatje, exhibition, artist, 1973, culture, canadian, underground, conceptualism, cultural, identity, centennial, magazines, michael, trasov, bec, press, montr, poets, intermedia, magazine, linguistic, cois, bonin, nationhood
+
+Top 50 terms for Cluster 8:
+smebr, nitrogen, mbr, sludge, removal, phosphorus, nitrate, ammonia, cod, dissolved, membrane, wastewater, nitrification, aeration, reactor, stage, effluent, denitrification, orp, oxygen, ibeid, bioreactor, treatment, nutrient, no3, reactors, orthophosphorus, nh3, concentration, electrokinetic, fouling, influent, tnt, electrode, organic, synthetic, input, tkn, anode, microorganisms, po4, compounds, improvement, submerged, melhem, bani, carbon, elektorowicz, conductivity, average
+
+Top 50 terms for Cluster 9:
+tio2, doped, photocatalytic, doping, toluene, cid, p25, ppm, band, metal, benzene, xylene, photocatalyst, catalyst, vocs, oxidation, dopants, pco, visible, catalysis, lamp, titanium, recombination, electron, light, afr, surface, dopant, photoactivity, degradation, catalysts, metals, photocatalysts, lattice, ions, irradiation, undoped, anatase, ethylbenzene, mwcm, carriers, adsorption, photogenerated, electrons, zno, charge, wo3, acetaldehyde, vuv, ti4
+
+================ KMeans with k = 20 ================
+Documents per cluster:
+  Cluster 0: 4 docs
+  Cluster 1: 132 docs
+  Cluster 2: 2 docs
+  Cluster 3: 2 docs
+  Cluster 4: 2 docs
+  Cluster 5: 1 docs
+  Cluster 6: 2 docs
+  Cluster 7: 2 docs
+  Cluster 8: 2 docs
+  Cluster 9: 2 docs
+  Cluster 10: 2 docs
+  Cluster 11: 2 docs
+  Cluster 12: 2 docs
+  Cluster 13: 2 docs
+  Cluster 14: 2 docs
+  Cluster 15: 2 docs
+  Cluster 16: 2 docs
+  Cluster 17: 2 docs
+  Cluster 18: 4 docs
+  Cluster 19: 2 docs
+
+Top 50 terms for Cluster 0:
+bipin, desai, sql, insert, null, employee, dept, name, char, emp, select, varchar2, delete, dob, typ, attribute, mysql, join, row, st1, copyforward, sin, smith, dname, string, sid, st3, ora, rows, entity, query, st2, sname, foreign, employees, tuples, bdate, ndg, abc, proj, mariadb, tuple, varchar, constraint, dbms, database, sec, trigger, cno, person
+
+Top 50 terms for Cluster 1:
+land, energy, hydrogen, urban, wind, biomass, buildings, occupant, sdgs, chp, lulc, district, n2o, doi, boiler, helium, microclimate, https, detonation, building, temperature, figure, pressure, sdg, digital, air, strat, heat, sustainable, preservation, org, simulation, thermal, cooling, cluster, plume, oss, consumption, boilers, mpa, electricity, mixtures, projects, demand, 20900, 1016, targets, flow, metadata, gas
+
+Top 50 terms for Cluster 2:
+transaction, employee, database, query, record, tuples, relational, relation, tuple, dbms, attribute, join, attributes, name, entity, empl, emp, relations, scheme, sql, records, locking, file, calculus, write, item, transactions, chapter, deadlock, fds, occurrence, figure, lock, concurrency, queries, book, decomposition, tree, timestamp, recovery, dependencies, string, course, client, copy, dependency, hierarchical, log, manipulation, salary
+
+Top 50 terms for Cluster 3:
+tio2, p25, photocatalytic, doped, photocatalysts, photocatalyst, mek, pco, adsorption, surface, doping, toluene, fluorination, removal, isobutanol, vuv, irradiation, visible, spectra, oxidation, anatase, vocs, pristine, light, band, recombination, catalysis, ppb, hydroxyl, humidity, reaction, degradation, metal, dopant, fluorinated, compounds, fig, concentration, rate, lattice, ions, efficiency, brookite, charge, bet, bench, formaldehyde, uvc, nickel, molecules
+
+Top 50 terms for Cluster 4:
+wheelchair, wus, wheelchairs, disability, emotional, apw, ehmi, rehabilitation, amw, perceptions, mas, physiotherapists, mobility, wdcs, clients, social, assistive, 2024, socio, pedestrians, sedps, experiences, stigma, users, disabilities, theme, participants, aesthetic, inclusivity, physiotherapy, stereotypes, perception, themes, rasoulivalajoozi, doi, https, medical, symbolic, gestures, illumina, empathy, independence, comfort, exactkeyword, trustworthiness, experience, interactions, hekkert, aesthetics, healthcare
+
+Top 50 terms for Cluster 5:
+ascaad, metaverse, session, 2022, virtual, topic, parallel, day, twin, digital, islamic, intelligence, architectural, artificial, immersive, blockchain, beirut, architecture, design, bim, realities, reality, bamboo, prototyping, parametric, game, customisation, figure, 2021, grasshopper, fabrication, augmented, facades, inpatient, visual, arab, environments, image, lebanon, urban, city, patterning, dataset, comfort, landmarks, generative, gamification, syntax, eeg, origami
+
+Top 50 terms for Cluster 6:
+moisture, rain, leakage, mold, wall, vapour, osb, hygrothermal, joist, stochastic, polyisocyanurate, air, permeance, clt, baseline, delphin, wufi, wrb, wool, mineral, exterior, cavity, insulated, deposition, pccs, condensation, walls, insulation, orientation, sheathing, cellulose, load, waterloo, south, influence, pcc, diffusivity, convection, wood, framed, figure, uncertainty, simulation, cladding, north, properties, qcl, infiltration, wind, factor
+
+Top 50 terms for Cluster 7:
+kiyooka, gallery, hicule, art, transcanada, vancouver, artists, countercultural, wieland, image, toronto, nationalism, roy, utopian, directory, letters, garde, bank, conceptual, morris, diart, 1972, avant, poetry, imaginary, book, ondaatje, exhibition, artist, 1973, culture, canadian, underground, conceptualism, cultural, identity, centennial, magazines, michael, trasov, bec, press, montr, poets, intermedia, magazine, linguistic, cois, bonin, nationhood
+
+Top 50 terms for Cluster 8:
+smebr, nitrogen, mbr, sludge, removal, phosphorus, nitrate, ammonia, cod, dissolved, membrane, wastewater, nitrification, aeration, reactor, stage, effluent, denitrification, orp, oxygen, ibeid, bioreactor, treatment, nutrient, no3, reactors, orthophosphorus, nh3, concentration, electrokinetic, fouling, influent, tnt, electrode, organic, synthetic, input, tkn, anode, microorganisms, po4, compounds, improvement, submerged, melhem, bani, carbon, elektorowicz, conductivity, average
+
+Top 50 terms for Cluster 9:
+tio2, doped, photocatalytic, doping, toluene, cid, p25, ppm, band, metal, benzene, xylene, photocatalyst, catalyst, vocs, oxidation, dopants, pco, visible, catalysis, lamp, titanium, recombination, electron, light, afr, surface, dopant, photoactivity, degradation, catalysts, metals, photocatalysts, lattice, ions, irradiation, undoped, anatase, ethylbenzene, mwcm, carriers, adsorption, photogenerated, electrons, zno, charge, wo3, acetaldehyde, vuv, ti4
+
+Top 50 terms for Cluster 10:
+bipv, collector, channel, thermal, air, heat, solar, convective, athienitis, temperature, rounis, wind, flow, chtc, candanedo, inlet, photovoltaic, fins, curtain, outlet, modules, expressions, glazed, insulation, deflector, pass, prototype, collectors, inlets, double, 1016, electrical, tripanagnostopoulos, tonui, simulator, convection, irradiance, stpv, unglazed, energy, desiccant, roof, transfer, absorber, tiwari, temperatures, figure, othman, modelling, pump
+
+Top 50 terms for Cluster 11:
+louver, parametric, louvers, nsga, qualities, architecture, urban, architectural, context, daylight, shading, design, exterior, energy, city, livability, interior, udi, buildings, spea, pareto, cultural, optimization, comfort, tabu, parameters, forms, cities, eui, daylighting, gamification, 1016, ade, qualitative, intangible, chapter, pattern, tangible, visual, algorithms, glare, evolutionary, domains, doi, algorithm, contextual, crossover, game, aesthetic, parametricism
+
+Top 50 terms for Cluster 12:
+pco, tio2, adsorption, ccfs, fgfs, photocatalytic, ozone, vocs, duct, irradiance, catalyst, reaction, concentration, toluene, vuv, air, ozonation, ppb, compounds, uvc, oxidation, ethanol, acetone, lamps, hexane, rate, ppm, surface, airflow, removal, pass, filter, formaldehyde, concentrations, kinetic, xylene, reactor, voc, test, inlet, figure, lamp, filters, 170, coefficient, cfm, mass, cin, indoor, ketones
+
+Top 50 terms for Cluster 13:
+cid, biomass, 4667, 4666, 3047, 3038, 3037, hubs, 3036, coordination, hub, communities, discounts, suppliers, cooperative, 3404, 2869, 2880, deliveries, 3021, supply, electricity, supplier, inventories, diesel, bioenergy, 000, 1835, 1834, 1868, 3398, 3022, ordering, inventory, quantity, 1829, chain, 3040, economies, 1860, 3397, 2868, northern, 1878, discount, 3409, 1877, 3013, delivery, energy
+
+Top 50 terms for Cluster 14:
+jet, injector, injection, pressure, liquid, needle, stagnation, screw, servo, injectors, plunger, piston, torque, detonation, drug, motor, clutch, actuator, nozzle, skin, viscosity, portaro, velocity, powered, fluid, force, chamber, glycerol, epidermis, injections, delivery, medication, pulse, mpa, kpa, figure, device, tissue, jets, orifice, peak, tube, friction, pressures, amplifier, viscous, coil, power, injectables, ring
+
+Top 50 terms for Cluster 15:
+sdgs, sdg, sustainable, estate, misc, leed, buildings, agenda, esg, gresb, award, chapter, building, reasoning, 2030, cucuzzella, halifax, matches, timber, green, entity, sustainability, abductive, sabmag, representamen, projects, goubran, deductive, design, energy, targets, cirs, awards, construction, 2017, difica, architecture, gsbres, sdg1, boma, goals, 2018, doi, architectural, perkins, environmental, jury, water, social, interpretant
+
+Top 50 terms for Cluster 16:
+imd, imds, programmer, authentication, cyber, patient, implantable, security, ieee, wireless, cpss, adversary, programmers, emergency, medical, attacks, cloaker, 2169, 3536, 2521727, ecg, republication, permitted, implanted, protocol, secret, device, nfc, implant, translations, devices, protocols, jamming, rst, cardiac, patients, battery, shield, threats, securing, guardian, biometric, redistribution, cryptographic, attack, privacy, fda, access, proximity, sends
+
+Top 50 terms for Cluster 17:
+citybem, sps, buildings, infection, weather, teb, temperature, gem, ubem, osm, urban, microclimate, surface, cityffd, airflow, energy, cooling, air, hrdps, cityrpi, simulation, building, fig, indoor, dampers, thermal, wind, ventilation, equations, heat, zone, archetype, outdoor, segregated, city, consumption, heatwave, load, covid, aerosol, geometrical, quanta, model, forecast, airborne, wall, floor, temperatures, station, outage
+
+Top 50 terms for Cluster 18:
+jet, injector, injection, pressure, needle, injectors, stagnation, nozzle, liquid, chamber, servo, skin, plunger, actuator, mpa, pulse, injections, fluid, piston, velocity, medication, powered, force, drug, tissue, crossref, driver, friction, ring, figure, prototype, peak, penetration, 6920, epidermis, appl, motor, pressures, coil, kpa, 2022, device, jets, commercially, delivery, orifice, transducer, diameter, deliver, khz
+
+Top 50 terms for Cluster 19:
+jet, nozzle, pressure, kpa, injection, detonation, mixture, needle, pressures, combustion, injections, injector, combustible, device, gel, oxygen, penetration, mixtures, stagnation, initial, glycerol, methane, uid, peak, gelatin, liquid, nozzles, piston, ethylene, traces, figure, shots, injectors, viscous, experimental, skin, portaro, drug, xed, frictional, obtained, chapter, fuel, wave, chamber, stoichiometric, mitragotri, ring, mean, velocity

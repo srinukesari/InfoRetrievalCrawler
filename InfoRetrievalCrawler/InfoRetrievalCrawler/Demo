@@ -1,0 +1,154 @@
+Demo File
+
+1. Purpose of this DemoFile
+    * Shows How to Run the Crawler and Build the Inverted Index
+    * Run Queries for sustainability and waste
+    * Run K-means Clustering on my_collection from above queries
+    * Inspect good and bad Clusters
+
+2. How to run the code
+    2.1 Install Dependencies
+        run the below command to install all dependencies needed
+
+    ```pip install -r requirements.txt ```
+
+        note: make sure you python3 installed in your system with upgraded pip
+
+    2.2 Run the Scrapy crawler and build inverted index:
+
+    ```scrapy crawl crawl_concordia_spectrum -a max_pdfs=$N```
+
+        run  the above cmd to run the crawler and max_pdfs number you can give, i run with N=5000 to get more pdfs where it has good possibility of evaluting k-means for k = 2,10,20
+
+        After running the above cmd
+            * crawls starting from https://spectrum.library.concordia.ca/
+            * stays inside library.concordia.ca domain
+            * Obeys robot.txt (where we set thisvalue to true in settings.py)
+            * Downloads N pdf's
+                - Extracts text from each pdf using pdfminner.six
+                - tokenize them
+                - Update inverted index and metadata 
+                - store them in their respective files
+                - delete's the downloaded pdf after the use
+
+    After the above steps, we have metadata and inverted index at
+    * data/index.json -> inverted index
+    * data/doc_metadat.json -> metadata
+
+3. Building my_collection and Query CLI walkthrough
+    Run the below cmd:
+    
+    ```python query_index.py```
+
+    which will open a interface after the inverted index and metadata and that interface will take two inputs 
+    0 -> to exit 
+    1 -> to enter queries
+
+    after entering 1, you are asked to enter queries (space-seperated), if you enter empty then it will take default queries "sustainability waste"
+
+    shows results for them. which contains no of docid's the resultant my_collection contains for both 
+
+4. K-means Clustering walkthrough
+    we use skicit-learn package to perform K-means clustering on above my_collection only.
+
+    run the below cmd:
+
+    ``` python cluster_documents.py >> cluster_result.txt```
+
+    this scripts do the following below:
+    * loads index.json and doc_metadata.json 
+    * identifies my_collection (docs containing “sustainability” or “waste”)
+    * print resultant size of each and union of queries.
+    * builds a TF–IDF matrix from the stored Index of those documents
+    * runs K-means for k = 2, 10, 20
+    * prints:
+        - Number of documents per cluster
+        - Top 50 terms per cluster
+    * cluster results were stored in cluster_result.txt file.
+
+5. Good Cluster Examples:
+    5.1. k = 2, it is a high-level split
+
+        For k = 2, we obtained:
+            Cluster 0: 6 docs
+            Cluster 1: 167 docs
+
+        Cluster 0 -> “Database”
+
+            Top terms include:
+                query, join, sql, employee, tuple, dbms,
+                relation
+
+        Why the above is a good cluster:
+            - Terms are relatable and on one topic
+            - All documents appear to be about database concepts
+
+        Cluster 1 -> "Life Sciences”
+
+            Top terms include:
+                air, pressure, wind, moisture, catalyst,
+                photocatalyst, biomass, surface, temperature
+
+        Why the above is a mixed cluster:
+            - Represents all types of keywords related to sciences and environment
+            - Clearly distinct from the technical “databse” cluster
+
+    
+    5.2. k = 10, more fine grained good clusters
+
+        With k = 10, we see more specialized themes:
+
+        Example Cluster 0 - “SQL Cluster”
+            Top words include: sql, insert, varchar2,   emp, dept, join, row.  
+            These are all basic SQL exercises. The cluster is clean and consistent.
+
+        Example Cluster 1 - "Disability Cluster”
+            Top words include: wheelchair, disability, emotional, rehabilitation, mobility, clients.  
+            These papers describe human experience and assistive technology, so they form a clear topic group.
+
+        Example Cluster 2 – “Photocatalysis Cluster”
+            Top words include: photocatalytic, doped, adsorption, oxidation.  
+            These are chemistry papers about VOC removal.
+
+        Example Cluster 3 – “Wastewater Cluster"
+            Top words include: nitrogen, ammonia, sludge, membrane, reactor.  
+            These documents talk about wastewater nutrient removal, forming a focused engineering group.
+
+        Example Cluster 4 – “Art and Culture Cluster” 
+            Top words include: gallery, artists, poetry, magazines, vancouver.  
+            These come from Canadian art and cultural studies documents.
+
+        Overall, $k = 10$ gives the clearest structure with several good topic clusters. Each small group has unique and meaningful terms.
+
+6. Bad Cluster Examples (Overclustering with k = 20)
+
+    When $k = 20$ is used, the clustering becomes unstable because My-collection has only 173 documents.
+
+    Some clusters have only one or two documents, and several clusters look almost the same.
+
+    Problem 1: Very tiny clusters
+        Some clusters have only 2 document. In these cases, the “cluster” is just the vocabulary of those two papers, so it is not a stable or meaningful group.
+
+    Problem 2: Overlapping scientific clusters 
+        Some engineering and chemistry clusters appear two or three times with only small changes in the
+        top words. This shows overclustering.
+
+    Problem 3: Hard to interpret 
+        Because many clusters share the same kind of scientific words, it becomes difficult to understand what makes them different.
+
+Overall, $k = 20$ creates too many clusters for the size of My-collection. It produces tiny, or unclear groups, and does not improve the understanding of the data.
+
+
+Summary:
+    1. k = 2
+        gives a clear high-level split between database documents and life-science research documents.
+
+    2. k = 10
+        gives the most readable and meaningful clusters. We get good topics such as SQL, Disabilty People, photocatalysis, wastewater, art, and culture and others...
+
+    3. k = 20
+        is too large for 173 documents. It creates many unstable and overlapping clusters and does not add useful structure.
+
+
+
+
